@@ -1,30 +1,29 @@
-# Hello! I'm Nátally 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,50:ffafcc,100:cdb4db&height=200&section=header&text=Hi,%20I'm%20N%C3%A1tally%20%F0%9F%8C%B8&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 
-I'm a Biomedical Informatics student at UFCSPA. I'm passionate about technology and challenges. I have always been curious and fascinated by science and innovation, which drives me to continuously challenge myself and seek to learn more from experienced individuals, new technologies, and trends.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1000&color=F15BB5&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer+%F0%9F%92%BB;Biomedical+Informatics+student+%F0%9F%A7%AC;AI+for+healthcare+researcher+%F0%9F%A9%BA;Hackathon+lover+%E2%9C%A8" alt="Typing SVG" />
+</p>
 
-Over the years, I have been involved in interdisciplinary projects that merge biology and technology, looking for innovative solutions to problems that can achieve better outcomes through technology. I am excited to see where my passion for science and computing will take me in the future, and I am determined to embrace new challenges and keep evolving in the tech field.
+<p align="center">
+  <a href="https://natallymartinsc.github.io/n-tally-martins-digital-canvas/"><img src="https://img.shields.io/badge/Portfolio-F15BB5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/natallymartins/"><img src="https://img.shields.io/badge/LinkedIn-C77DFF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
 
-Additionally, I am a Software Engineer intern. 
+---
 
-## 🧠 Areas of Interest
+### 🌷 About me
 
-- Biomedical Informatics
-- Software Development
-- Machine Learning
-- Innovation and Technology
-- Diagnostic Imaging
+I'm a **Full-Stack Software Engineer at Dell Technologies** and a **Biomedical Informatics student at UFCSPA**. I build scalable enterprise software by day and research AI for healthcare in between. My favorite place is where software engineering meets medicine: backend systems that keep business-critical workflows running, and deep learning models that could help clinicians decide faster.
 
-## 💻 Currently Learning
+I love a good challenge 💪, which is why you'll often find me at hackathons, building something from scratch with a great team before the clock runs out.
 
-- Machine Learning
-- Image Processing
-- Sinal Processing
-- Diagnostic Imaging
-- Bioinformatics
-
-## 🚀 Currently Projects
-- **Vem Comigo**: I'm currently working on the development of "Vem Comigo," an app for my university
-
-![Nátally's GitHub stats](https://github-readme-stats.vercel.app/api?username=natallymartinsc&theme=dracula&show_icons=true)
+---
 
 
+<h4 align="center">💖 Languages & tools I work with</h4>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,react,ts,js,html,css,tailwind,vite,python,pytorch,git,githubactions&theme=light&perline=7" alt="Languages and tools" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:cdb4db,50:ffafcc,100:ffc8dd&height=120&section=footer" />
