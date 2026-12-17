@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://natallymartinsc.github.io/n-tally-martins-digital-canvas/"><img src="https://img.shields.io/badge/Portfolio-F15BB5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://natallymartinsc.github.io/natallyMartins/"><img src="https://img.shields.io/badge/Portfolio-F15BB5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/natallymartins/"><img src="https://img.shields.io/badge/LinkedIn-C77DFF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
